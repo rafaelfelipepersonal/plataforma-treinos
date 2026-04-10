@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FitPro — Plataforma de treinos personalizados online. Acesse seus treinos, veja séries, repetições e vídeos explicativos.">
+  <title>FitPro — Treinos Online</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app"></div>
+  <div id="toast-container"></div>
+
+  <div id="modal-overlay" class="modal-overlay hidden">
+    <div id="modal-container" class="modal-container">
+      <button class="modal-close" onclick="Utils.closeModal()">×</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <div id="media-viewer" class="media-viewer hidden">
+    <button class="media-viewer-close" onclick="Utils.closeMediaViewer()">×</button>
+    <div id="media-viewer-content"></div>
+  </div>
+
+  <!-- Supabase JS SDK -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+  <!-- Config (must be before supabase.js) -->
+  <script src="js/config.js"></script>
+  <!-- Supabase client init -->
+  <script src="js/supabase.js"></script>
+  <!-- Storage -->
+  <script src="js/storage.js"></script>
+  <!-- Core -->
+  <script src="js/data.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/utils.js"></script>
+  <!-- Views -->
+  <script src="js/views/login.js"></script>
+  <script src="js/views/admin-shell.js"></script>
+  <script src="js/views/admin-dashboard.js"></script>
+  <script src="js/views/admin-biblioteca.js"></script>
+  <script src="js/views/admin-alunos.js"></script>
+  <script src="js/views/student-shell.js"></script>
+  <script src="js/views/student-dashboard.js"></script>
+  <script src="js/views/student-treino.js"></script>
+  <!-- App Router -->
+  <script src="js/app.js"></script>
+</body>
+</html>
